@@ -115,7 +115,7 @@ class Blockchain {
             return `区块 #${nextBlock.index} 的索引不连续`;
         }
         if (previousBlock.hash !== nextBlock.previousHash) {
-            return `区块 #${nextBlock.index} 的 previousHash 与上一区块不匹配`;
+            return `区块 #${nextBlock.index} 的 previousHash 与上一匹配`;
         }
         if (this.calculateHashForBlock(nextBlock) !== nextBlock.hash) {
             return `区块 #${nextBlock.index} 的哈希与内容不匹配（数据可能被篡改）`;
